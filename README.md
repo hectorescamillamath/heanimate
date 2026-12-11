@@ -8,6 +8,12 @@
 
 ---
 
+<p align="center"><a href="https://github.com/hectorescamillamath/heanimate/raw/main/descargas/HE-Animate-0.1.zip"><b>⬇ Descargar HE Animate 0.1 para Windows (.zip)</b></a></p>
+
+<p align="center">Gratis · Windows 10 u 11 · requiere Python 3.10 o superior · ver <a href="#1-instalación">instalación</a></p>
+
+---
+
 HE Animate convierte ilustraciones en **marionetas digitales**: separas el personaje en piezas (cabeza, brazos, manos…), defines dónde gira cada una y lo animas con **fotogramas clave**, **poses** y **movimientos automáticos**. También anima objetos, textos y la **cámara**, y reacciona a tu **voz**, ideal para personajes sin boca. Exporta a **MP4**, a **video con fondo verde** para el croma de HE Video, a **video con transparencia** (MOV o WEBM), a **secuencia PNG** y a **GIF**.
 
 ![Interfaz de HE Animate](imagenes/interfaz.png)
@@ -36,12 +42,26 @@ HE Animate convierte ilustraciones en **marionetas digitales**: separas el perso
 
 ## 1. Instalación
 
-**Requisitos:** Windows 10 u 11 y Python 3.10 o superior. Para exportar video hace falta FFmpeg en `C:\ffmpeg`, el mismo que usa HE Video.
+Estos pasos sirven para cualquier persona que quiera instalar HE Animate en su propio computador.
 
-1. Abre `C:\APPS CLAUDE\EditorAnimacion` y haz doble clic en **`instalar.bat`**. Este archivo instala PySide6, numpy, Pillow y onnxruntime, y crea el acceso directo **HE Animate** en el escritorio y en el menú Inicio.
-2. Abre el programa desde el ícono del escritorio.
+**Requisitos**
+- Windows 10 u 11.
+- **Python 3.10 o superior**: descárgalo de <https://www.python.org/downloads/> y, en el instalador, marca la casilla **«Add python.exe to PATH»**.
+- **FFmpeg**, para exportar video (lo instala `instalar.bat` si falta; también sirve si ya existe en `C:\ffmpeg`).
+- Conexión a internet durante la instalación.
 
-El quitado de fondo con IA (dentro del despiece) usa el mismo modelo que HE Imagen. Si ya lo descargaste allí, se aprovecha; si no, se descarga una sola vez (≈ 179 MB).
+**Pasos**
+1. **Descarga** el archivo [HE-Animate-0.1.zip](https://github.com/hectorescamillamath/heanimate/raw/main/descargas/HE-Animate-0.1.zip).
+2. **Desbloquéalo** antes de descomprimirlo: clic derecho sobre el archivo → *Propiedades* → marca **«Desbloquear»** → *Aceptar*. Así Windows no bloqueará los archivos del programa.
+3. **Descomprímelo** en una carpeta fija, por ejemplo `C:\Programas` o `Documentos` (no lo dejes dentro del .zip). Queda la carpeta **`EditorAnimacion`**.
+4. Entra en esa carpeta y haz doble clic en **`instalar.bat`**. Este archivo instala las librerías que necesita el programa, revisa FFmpeg y crea el acceso directo **HE Animate** en el escritorio y en el menú Inicio. Si Windows muestra «Windows protegió su PC», pulsa *Más información* → *Ejecutar de todas formas*.
+5. Abre el programa desde el ícono del escritorio.
+
+**Modelo de IA para quitar fondos** (dentro del despiece): se descarga solo la primera vez (≈ 179 MB). Si **HE Imagen** está instalado en la misma carpeta que HE Animate (las dos carpetas una junto a la otra), se reutiliza su modelo y no se descarga de nuevo.
+
+**Actualizar a una versión nueva:** descarga el .zip nuevo y descomprímelo **encima** de la carpeta anterior, reemplazando los archivos. Tus proyectos no se pierden, porque están guardados donde tú los dejaste. Luego vuelve a ejecutar `instalar.bat`.
+
+> Si en algún momento borras el acceso directo, vuelve a crearlo con `crear_acceso_directo.bat`. Si el programa no abre, ejecuta `iniciar.bat` para ver el mensaje de error.
 
 ## 2. Ideas clave
 
@@ -247,11 +267,12 @@ También puedes elegir el **tamaño** (el del proyecto, la mitad o el doble), el
 | Una pieza tapa a otra que debería ir delante | Usa *Traer adelante* o *Enviar atrás*. |
 | Mis cambios no crean claves | Estás en el modo Armar: pasa a ● Animar (Tab). |
 | Los movimientos de voz no hacen nada | Agrega el audio y marca que es voz (clic derecho sobre él). |
-| No aparecen los formatos de video al exportar | Falta FFmpeg en `C:\ffmpeg`; mientras tanto, usa la secuencia PNG. |
+| No aparecen los formatos de video al exportar | Falta FFmpeg: vuelve a ejecutar `instalar.bat` (lo instala si falta); mientras tanto, usa la secuencia PNG. |
 
 ## 17. Historial de versiones
 
 ### 0.1 — 11 de diciembre de 2026
+- Paquete descargable para instalarlo en cualquier equipo con Windows.
 - Primera versión.
 - Despiece de ilustraciones: quitar fondo con IA, lazo poligonal y libre, rectángulo, varita, pincel de selección, borde de solape y relleno de huecos.
 - Pivotes automáticos y armado de personajes.
