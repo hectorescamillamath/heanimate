@@ -2,15 +2,17 @@
 
 <h1 align="center">HE Animate — Manual de uso</h1>
 
-<p align="center">Animación de personajes por piezas para Windows · versión 0.1</p>
+<p align="center">Animación de personajes por piezas para Windows · versión 0.2</p>
 
 <p align="center"><img src="imagenes/demo.gif" alt="Animación de ejemplo hecha con HE Animate"></p>
 
 ---
 
-<p align="center"><a href="https://github.com/hectorescamillamath/heanimate/raw/main/descargas/HE-Animate-0.1.zip"><b>⬇ Descargar HE Animate 0.1 para Windows (.zip)</b></a></p>
+<p align="center"><a href="https://github.com/hectorescamillamath/heanimate/raw/main/descargas/HE-Animate-0.2.zip"><b>⬇ Descargar HE Animate 0.2 para Windows (.zip)</b></a></p>
 
 <p align="center">Gratis · Windows 10 u 11 · requiere Python 3.10 o superior · ver <a href="#1-instalación">instalación</a></p>
+
+<p align="center">¿Primera vez creando un personaje? Sigue el <a href="https://github.com/hectorescamillamath/heanimate/blob/main/TUTORIAL-PERSONAJES.md"><b>tutorial paso a paso</b></a> (sirve también para animarlo con tu cuerpo en HE Character).</p>
 
 ---
 
@@ -51,7 +53,7 @@ Estos pasos sirven para cualquier persona que quiera instalar HE Animate en su p
 - Conexión a internet durante la instalación.
 
 **Pasos**
-1. **Descarga** el archivo [HE-Animate-0.1.zip](https://github.com/hectorescamillamath/heanimate/raw/main/descargas/HE-Animate-0.1.zip).
+1. **Descarga** el archivo [HE-Animate-0.2.zip](https://github.com/hectorescamillamath/heanimate/raw/main/descargas/HE-Animate-0.2.zip).
 2. **Desbloquéalo** antes de descomprimirlo: clic derecho sobre el archivo → *Propiedades* → marca **«Desbloquear»** → *Aceptar*. Así Windows no bloqueará los archivos del programa.
 3. **Descomprímelo** en una carpeta fija, por ejemplo `C:\Programas` o `Documentos` (no lo dejes dentro del .zip). Queda la carpeta **`EditorAnimacion`**.
 4. Entra en esa carpeta y haz doble clic en **`instalar.bat`**. Este archivo instala las librerías que necesita el programa, revisa FFmpeg y crea el acceso directo **HE Animate** en el escritorio y en el menú Inicio. Si Windows muestra «Windows protegió su PC», pulsa *Más información* → *Ejecutar de todas formas*.
@@ -110,7 +112,12 @@ Estos pasos sirven para cualquier persona que quiera instalar HE Animate en su p
 
 *Guardar PNG…* exporta las piezas por separado, por si quieres retocarlas en **HE Imagen**.
 
-¿Ya tienes las piezas en archivos separados? Usa **Personajes → 🧩 Personaje desde piezas PNG…**
+¿Ya tienes las piezas en archivos separados? Usa **Personajes → 🧩 Personaje desde piezas PNG…** y selecciónalas todas a la vez.
+
+- Si todos los PNG tienen **el mismo tamaño** (por ejemplo, capas exportadas de un mismo lienzo en Krita, GIMP o Photopea), cada pieza **queda en su lugar** y recibe un pivote automático, como en el despiece. Solo falta ajustar la jerarquía y los pivotes en el modo Armar.
+- Si tienen tamaños distintos, quedan en fila para que las ubiques con ✥ Mover.
+
+El nombre de cada archivo es el nombre de la pieza: `Brazo derecho.png` crea la pieza *Brazo derecho*. El [tutorial de personajes](https://github.com/hectorescamillamath/heanimate/blob/main/TUTORIAL-PERSONAJES.md) explica este camino completo.
 
 ## 5. Armar el personaje (modo Armar)
 
@@ -153,7 +160,9 @@ También puedes escribir valores exactos en la pestaña **Pieza** (posición, gi
 
 Una pieza puede tener **varias imágenes**: el visor con distintas expresiones, la mano abierta o cerrada, los ojos abiertos o cerrados.
 
-1. Selecciona la pieza y pulsa **➕ Agregar imagen…** en la pestaña *Pieza*. Si la imagen tiene otro tamaño, se ajusta al de la pieza.
+1. Selecciona la pieza y pulsa **➕ Agregar imagen…** en la pestaña *Pieza*. Puedes elegir varias imágenes a la vez; cada una toma el nombre de su archivo (`feliz.png` → *feliz*). Si alguna tiene otro tamaño que la pieza, el programa pregunta:
+   - **Tamaño real, centrada:** la imagen conserva su tamaño y la pieza no se mueve de lugar. Útil para expresiones que crecen, como un símbolo más alto en la sorpresa.
+   - **Ajustar a la pieza:** la imagen se encoge para caber en la pieza.
 2. En el modo Animar, elige la imagen en **Imagen (expresión)**: el cambio queda como una clave y ocurre de golpe en ese instante.
 
 El robot de ejemplo trae un visor con cuatro expresiones: *base*, *feliz*, *sorpresa* y *pensando*.
@@ -270,6 +279,11 @@ También puedes elegir el **tamaño** (el del proyecto, la mitad o el doble), el
 | No aparecen los formatos de video al exportar | Falta FFmpeg: vuelve a ejecutar `instalar.bat` (lo instala si falta); mientras tanto, usa la secuencia PNG. |
 
 ## 17. Historial de versiones
+
+### 0.2 — 15 de diciembre de 2026
+- *Personaje desde piezas PNG*: si los archivos tienen el mismo tamaño (capas de un mismo lienzo), cada pieza queda en su lugar con un pivote automático.
+- *Agregar imagen*: con imágenes de otro tamaño, ahora se puede conservar su tamaño real, centradas, sin que la pieza se mueva.
+- Nuevo [tutorial para crear personajes](https://github.com/hectorescamillamath/heanimate/blob/main/TUTORIAL-PERSONAJES.md).
 
 ### 0.1 — 11 de diciembre de 2026
 - Paquete descargable para instalarlo en cualquier equipo con Windows.
